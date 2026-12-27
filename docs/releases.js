@@ -11,7 +11,7 @@
  */
 window.WSPOD_SITE = {
   name: "W's pod",
-  repo: "waran258/IpodPlayer",
+  repo: "waran1018/W-s-pod",
   latest: "v1.1.1",
   donation: "https://afdian.com/a/waran258",
   releases: [
