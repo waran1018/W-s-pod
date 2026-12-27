@@ -1,0 +1,30 @@
+# Gradle / Android
+.gradle/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+.idea/
+
+# APK / 签名
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# 下载页要随 GitHub Pages 一起发布的 APK
+!docs/releases/*.apk
+
+# 本机诊断与备份
+fix_diag*.txt
+ui_diag*.txt
+qq_lyric_log.txt
+qrc_*.txt
+*.bak
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
