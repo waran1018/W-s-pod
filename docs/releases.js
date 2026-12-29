@@ -12,11 +12,11 @@
 window.WSPOD_SITE = {
   name: "W's pod",
   repo: "waran1018/W-s-pod",
-  latest: "v1.1.12",
+  latest: "v1.1.13",
   donation: "https://afdian.com/a/waran258",
   releases: [
     {
-      version: "v1.1.12",
+      version: "v1.1.13",
       code: 159,
       date: "2026-12-29",
       title: "更新日志",
@@ -32,9 +32,9 @@ window.WSPOD_SITE = {
       ],
       download: {
         label: "Android 版 · Debug APK",
-        file: "Wspod-v1.1.12-debug.apk",
+        file: "Wspod-v1.1.13-debug.apk",
         size: "12.3 MB",
-        url: "./releases/Wspod-v1.1.12-debug.apk",
+        url: "./releases/Wspod-v1.1.13-debug.apk",
         sha256: "066372339C7DB8E379B3AFEC8D614F54B8BD671F96AF644C6C172D56CC76B4C2"
       }
     },
