@@ -35,7 +35,7 @@ window.WSPOD_SITE = {
         file: "Wspod-v1.1.13-debug.apk",
         size: "12.3 MB",
         url: "./releases/Wspod-v1.1.13-debug.apk",
-        sha256: "066372339C7DB8E379B3AFEC8D614F54B8BD671F96AF644C6C172D56CC76B4C2"
+        sha256: "277AECB67ECDBDE0672A954871C765F04620A55C37023D08ED180012D34E3490"
       }
     },
     {
